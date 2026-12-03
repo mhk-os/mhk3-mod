@@ -20,7 +20,6 @@ MonoBehaviour:
   reaction: {fileID: 11400000, guid: 31ad0b374bb554248a9147ffbaf9813f, type: 2}
   overrides:
   - characterAnimation
-  - applySound
   duration: 2
   durationFromAnimation: 0
   refreshOnReapply: 1
@@ -69,7 +68,7 @@ MonoBehaviour:
   opacity: 1
   useCharacterAnimation: 1
   characterAnimation: 18
-  applySound: {fileID: 8300000, guid: 01fe66c970acc4789a1bdcef2ed8a42d, type: 3}
+  applySound: {fileID: 0}
   expiringSound: {fileID: 0}
   expiringSoundLead: 3
   endSound: {fileID: 0}
