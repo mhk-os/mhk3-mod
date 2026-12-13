@@ -14,7 +14,7 @@ The kart's engine is its own part (`Chassis/Engine`), split from the chassis mes
 
 ## Shrinker
 
-The shrink ray reduces kart size and engine top speed to 27%, with half acceleration, for 10 seconds. A hit also reduces current horizontal velocity to 27% so a kart cannot coast at its old speed after shrinking; vertical velocity is preserved. Driving modifiers return to normal when the effect ends.
+The shrink ray cuts a kart's size and top speed to 27% for 5 seconds and halves its acceleration. A hit immediately reduces horizontal speed to 27% without changing vertical speed.
 
 ## Character portraits
 
