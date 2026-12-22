@@ -16,7 +16,7 @@ MonoBehaviour:
   title: Moorhuhn Kart 3
   author: Phenomedia / Sproing (original), MHK:OSE port
   version: 
-  description: Tracks, powerups and the characters Alien, Affe and Tod of Moorhuhn Kart 3 (2007).
+  description: Adds content from Moorhuhn Kart 3.
   loadOrder: 30
   includes: []
   logo: {fileID: 2800000, guid: 878e9024ef73420ab277aabb5d7e1659, type: 3}
